@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "moduleName": "Demo: Euglena Reactor",
+  "missionBasis": {
+    "designCrew": 4,
+    "designSols": 500,
+    "fixedInstalledSystem": true
+  },
+  "supportedCrewCount": 4,
+  "averageEnergyRequiredPerTimestep": {
+    "value": 11.7,
+    "unit": "kW/hour"
+  },
+  "averageHeatOutput": {
+    "value": 11.7,
+    "unit": "kW"
+  },
+  "flowRules": [
+    {
+      "direction": "consume",
+      "thingId": "power",
+      "amount": 11.7,
+      "unit": "kW",
+      "cadence": "every-hour",
+      "id": "rule-1",
+      "thingLabel": "power"
+    },
+    {
+      "direction": "consume",
+      "thingId": "potable-water",
+      "amount": 0.615,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-2",
+      "thingLabel": "potable-water"
+    },
+    {
+      "direction": "consume",
+      "thingId": "o2",
+      "amount": 65.5,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-3",
+      "thingLabel": "o2"
+    },
+    {
+      "direction": "consume",
+      "thingId": "co2",
+      "amount": 68.9,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-4",
+      "thingLabel": "co2"
+    },
+    {
+      "direction": "consume",
+      "thingId": "reactive-nitrogen",
+      "amount": 0.328,
+      "unit": "kg",
+      "cadence": "every-day",
+      "id": "rule-5",
+      "thingLabel": "reactive-nitrogen"
+    },
+    {
+      "direction": "produce",
+      "thingId": "o2",
+      "amount": 72.0,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-6",
+      "thingLabel": "o2"
+    },
+    {
+      "direction": "produce",
+      "thingId": "co2",
+      "amount": 68.9,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-7",
+      "thingLabel": "co2"
+    }
+  ],
+  "foodProducts": [
+    {
+      "id": "food-1",
+      "name": "Dried Euglena biomass",
+      "caloriesPerKg": 4200,
+      "amount": 3.58,
+      "cadence": "every-day"
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "supp-1",
+      "name": "Glucose substrate",
+      "direction": "input",
+      "amount": 4.14,
+      "unit": "kg/day"
+    }
+  ],
+  "crewScaling": {
+    "mode": "fixed"
+  }
+}

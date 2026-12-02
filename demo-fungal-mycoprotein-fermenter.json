@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "moduleName": "Demo: Fungal Mycoprotein Fermenter",
+  "missionBasis": {
+    "designCrew": 4,
+    "designSols": 500,
+    "fixedInstalledSystem": true
+  },
+  "supportedCrewCount": 4,
+  "averageEnergyRequiredPerTimestep": {
+    "value": 0.827,
+    "unit": "kW/hour"
+  },
+  "averageHeatOutput": {
+    "value": 0.827,
+    "unit": "kW"
+  },
+  "flowRules": [
+    {
+      "direction": "consume",
+      "thingId": "power",
+      "amount": 0.827,
+      "unit": "kW",
+      "cadence": "every-hour",
+      "id": "rule-1",
+      "thingLabel": "power"
+    },
+    {
+      "direction": "consume",
+      "thingId": "o2",
+      "amount": 153,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-2",
+      "thingLabel": "o2"
+    },
+    {
+      "direction": "consume",
+      "thingId": "reactive-nitrogen",
+      "amount": 0.451,
+      "unit": "kg",
+      "cadence": "every-day",
+      "id": "rule-3",
+      "thingLabel": "reactive-nitrogen"
+    },
+    {
+      "direction": "produce",
+      "thingId": "co2",
+      "amount": 161,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-4",
+      "thingLabel": "co2"
+    }
+  ],
+  "foodProducts": [
+    {
+      "id": "food-1",
+      "name": "Dried mycoprotein",
+      "caloriesPerKg": 3500,
+      "amount": 4.3,
+      "cadence": "every-day"
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "supp-1",
+      "name": "Glucose substrate",
+      "direction": "input",
+      "amount": 9.66,
+      "unit": "kg/day"
+    }
+  ],
+  "crewScaling": {
+    "mode": "fixed"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "moduleName": "Demo: Mixed Crop Growth Chamber",
+  "missionBasis": {
+    "designCrew": 4,
+    "designSols": 500,
+    "fixedInstalledSystem": true
+  },
+  "supportedCrewCount": 4,
+  "averageEnergyRequiredPerTimestep": {
+    "value": 97.6,
+    "unit": "kW/hour"
+  },
+  "averageHeatOutput": {
+    "value": 97.6,
+    "unit": "kW"
+  },
+  "flowRules": [
+    {
+      "direction": "consume",
+      "thingId": "power",
+      "amount": 97.6,
+      "unit": "kW",
+      "cadence": "every-hour",
+      "id": "rule-1",
+      "thingLabel": "power"
+    },
+    {
+      "direction": "consume",
+      "thingId": "potable-water",
+      "amount": 1410,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-2",
+      "thingLabel": "potable-water"
+    },
+    {
+      "direction": "consume",
+      "thingId": "co2",
+      "amount": 324,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-3",
+      "thingLabel": "co2"
+    },
+    {
+      "direction": "consume",
+      "thingId": "reactive-nitrogen",
+      "amount": 0.271,
+      "unit": "kg",
+      "cadence": "every-day",
+      "id": "rule-4",
+      "thingLabel": "reactive-nitrogen"
+    },
+    {
+      "direction": "produce",
+      "thingId": "o2",
+      "amount": 340,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-5",
+      "thingLabel": "o2"
+    },
+    {
+      "direction": "produce",
+      "thingId": "grey-water",
+      "amount": 1270,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-6",
+      "thingLabel": "grey-water"
+    }
+  ],
+  "foodProducts": [
+    {
+      "id": "food-1",
+      "name": "Mixed crop edible biomass (dry-equivalent)",
+      "caloriesPerKg": 3700,
+      "amount": 4.07,
+      "cadence": "every-day"
+    }
+  ],
+  "inedibleBiomass": [
+    {
+      "id": "inedible-1",
+      "name": "Inedible crop biomass",
+      "amount": 4.97,
+      "cadence": "every-day",
+      "waterFraction": 0.0
+    }
+  ],
+  "crewScaling": {
+    "mode": "fixed"
+  }
+}

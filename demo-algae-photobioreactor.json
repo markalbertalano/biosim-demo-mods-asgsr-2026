@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "moduleName": "Demo: Algae Photobioreactor",
+  "missionBasis": {
+    "designCrew": 4,
+    "designSols": 500,
+    "fixedInstalledSystem": true
+  },
+  "supportedCrewCount": 4,
+  "averageEnergyRequiredPerTimestep": {
+    "value": 28.1,
+    "unit": "kW/hour"
+  },
+  "averageHeatOutput": {
+    "value": 28.1,
+    "unit": "kW"
+  },
+  "flowRules": [
+    {
+      "direction": "consume",
+      "thingId": "power",
+      "amount": 28.1,
+      "unit": "kW",
+      "cadence": "every-hour",
+      "id": "rule-1",
+      "thingLabel": "power"
+    },
+    {
+      "direction": "consume",
+      "thingId": "potable-water",
+      "amount": 2.15,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-2",
+      "thingLabel": "potable-water"
+    },
+    {
+      "direction": "consume",
+      "thingId": "co2",
+      "amount": 174,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-3",
+      "thingLabel": "co2"
+    },
+    {
+      "direction": "consume",
+      "thingId": "reactive-nitrogen",
+      "amount": 0.467,
+      "unit": "kg",
+      "cadence": "every-day",
+      "id": "rule-4",
+      "thingLabel": "reactive-nitrogen"
+    },
+    {
+      "direction": "produce",
+      "thingId": "o2",
+      "amount": 248,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-5",
+      "thingLabel": "o2"
+    }
+  ],
+  "foodProducts": [
+    {
+      "id": "food-1",
+      "name": "Dried microalgae",
+      "caloriesPerKg": 3500,
+      "amount": 4.3,
+      "cadence": "every-day"
+    }
+  ],
+  "crewScaling": {
+    "mode": "fixed"
+  }
+}

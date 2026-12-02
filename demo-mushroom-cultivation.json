@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "moduleName": "Demo: Mushroom Cultivation",
+  "missionBasis": {
+    "designCrew": 4,
+    "designSols": 500,
+    "fixedInstalledSystem": true
+  },
+  "supportedCrewCount": 4,
+  "averageEnergyRequiredPerTimestep": {
+    "value": 0.6,
+    "unit": "kW/hour"
+  },
+  "averageHeatOutput": {
+    "value": 0.6,
+    "unit": "kW"
+  },
+  "flowRules": [
+    {
+      "direction": "consume",
+      "thingId": "power",
+      "amount": 0.6,
+      "unit": "kW",
+      "cadence": "every-hour",
+      "id": "rule-1",
+      "thingLabel": "power"
+    },
+    {
+      "direction": "consume",
+      "thingId": "potable-water",
+      "amount": 6.0,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-2",
+      "thingLabel": "potable-water"
+    },
+    {
+      "direction": "consume",
+      "thingId": "o2",
+      "amount": 73.8,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-3",
+      "thingLabel": "o2"
+    },
+    {
+      "direction": "produce",
+      "thingId": "co2",
+      "amount": 67.9,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-4",
+      "thingLabel": "co2"
+    },
+    {
+      "direction": "produce",
+      "thingId": "dry-waste",
+      "amount": 2.49,
+      "unit": "kg",
+      "cadence": "every-day",
+      "id": "rule-5",
+      "thingLabel": "dry-waste"
+    }
+  ],
+  "foodProducts": [
+    {
+      "id": "food-1",
+      "name": "Fresh oyster mushrooms",
+      "caloriesPerKg": 330,
+      "amount": 4.47,
+      "cadence": "every-day"
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "supp-1",
+      "name": "Plant residue substrate (dry)",
+      "direction": "input",
+      "amount": 4.97,
+      "unit": "kg/day"
+    }
+  ],
+  "crewScaling": {
+    "mode": "fixed"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "moduleName": "Demo: Cultivated Cell Protein",
+  "missionBasis": {
+    "designCrew": 4,
+    "designSols": 500,
+    "fixedInstalledSystem": true
+  },
+  "supportedCrewCount": 4,
+  "averageEnergyRequiredPerTimestep": {
+    "value": 2.0,
+    "unit": "kW/hour"
+  },
+  "averageHeatOutput": {
+    "value": 2.0,
+    "unit": "kW"
+  },
+  "flowRules": [
+    {
+      "direction": "consume",
+      "thingId": "power",
+      "amount": 2.0,
+      "unit": "kW",
+      "cadence": "every-hour",
+      "id": "rule-1",
+      "thingLabel": "power"
+    },
+    {
+      "direction": "consume",
+      "thingId": "o2",
+      "amount": 34.3,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-2",
+      "thingLabel": "o2"
+    },
+    {
+      "direction": "produce",
+      "thingId": "co2",
+      "amount": 43.6,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-3",
+      "thingLabel": "co2"
+    },
+    {
+      "direction": "produce",
+      "thingId": "grey-water",
+      "amount": 0.895,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-4",
+      "thingLabel": "grey-water"
+    }
+  ],
+  "foodProducts": [
+    {
+      "id": "food-1",
+      "name": "Cultivated cell mass (wet)",
+      "caloriesPerKg": 1200,
+      "amount": 12.5,
+      "cadence": "every-day"
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "supp-1",
+      "name": "Glucose in medium",
+      "direction": "input",
+      "amount": 6.02,
+      "unit": "kg/day"
+    }
+  ],
+  "crewScaling": {
+    "mode": "fixed"
+  }
+}

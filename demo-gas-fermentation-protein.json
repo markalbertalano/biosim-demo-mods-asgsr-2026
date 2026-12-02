@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "moduleName": "Demo: Gas-Fermentation Protein Reactor",
+  "missionBasis": {
+    "designCrew": 4,
+    "designSols": 500,
+    "fixedInstalledSystem": true
+  },
+  "supportedCrewCount": 4,
+  "averageEnergyRequiredPerTimestep": {
+    "value": 1.16,
+    "unit": "kW/hour"
+  },
+  "averageHeatOutput": {
+    "value": 1.16,
+    "unit": "kW"
+  },
+  "flowRules": [
+    {
+      "direction": "consume",
+      "thingId": "power",
+      "amount": 1.16,
+      "unit": "kW",
+      "cadence": "every-hour",
+      "id": "rule-1",
+      "thingLabel": "power"
+    },
+    {
+      "direction": "consume",
+      "thingId": "o2",
+      "amount": 222,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-2",
+      "thingLabel": "o2"
+    },
+    {
+      "direction": "consume",
+      "thingId": "co2",
+      "amount": 148,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-3",
+      "thingLabel": "co2"
+    },
+    {
+      "direction": "consume",
+      "thingId": "h2",
+      "amount": 772,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-4",
+      "thingLabel": "h2"
+    },
+    {
+      "direction": "consume",
+      "thingId": "reactive-nitrogen",
+      "amount": 0.415,
+      "unit": "kg",
+      "cadence": "every-day",
+      "id": "rule-5",
+      "thingLabel": "reactive-nitrogen"
+    },
+    {
+      "direction": "produce",
+      "thingId": "grey-water",
+      "amount": 12.2,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-6",
+      "thingLabel": "grey-water"
+    }
+  ],
+  "foodProducts": [
+    {
+      "id": "food-1",
+      "name": "Dried bacterial protein",
+      "caloriesPerKg": 4000,
+      "amount": 3.76,
+      "cadence": "every-day"
+    }
+  ],
+  "crewScaling": {
+    "mode": "fixed"
+  }
+}

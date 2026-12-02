@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "moduleName": "Demo: Artificial Photosynthesis System",
+  "missionBasis": {
+    "designCrew": 4,
+    "designSols": 500,
+    "fixedInstalledSystem": true
+  },
+  "supportedCrewCount": 4,
+  "averageEnergyRequiredPerTimestep": {
+    "value": 13.9,
+    "unit": "kW/hour"
+  },
+  "averageHeatOutput": {
+    "value": 13.9,
+    "unit": "kW"
+  },
+  "flowRules": [
+    {
+      "direction": "consume",
+      "thingId": "power",
+      "amount": 13.9,
+      "unit": "kW",
+      "cadence": "every-hour",
+      "id": "rule-1",
+      "thingLabel": "power"
+    },
+    {
+      "direction": "consume",
+      "thingId": "potable-water",
+      "amount": 13.2,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-2",
+      "thingLabel": "potable-water"
+    },
+    {
+      "direction": "consume",
+      "thingId": "co2",
+      "amount": 733,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-3",
+      "thingLabel": "co2"
+    },
+    {
+      "direction": "produce",
+      "thingId": "o2",
+      "amount": 733,
+      "unit": "mol",
+      "cadence": "every-day",
+      "id": "rule-4",
+      "thingLabel": "o2"
+    }
+  ],
+  "foodProducts": [],
+  "supplementary": [
+    {
+      "id": "supp-1",
+      "name": "Acetic acid feedstock",
+      "direction": "output",
+      "amount": 22.0,
+      "unit": "kg/day"
+    }
+  ],
+  "crewScaling": {
+    "mode": "fixed"
+  }
+}

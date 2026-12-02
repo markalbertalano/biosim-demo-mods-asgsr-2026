@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "moduleName": "Demo: Food Fabricator",
+  "missionBasis": {
+    "designCrew": 4,
+    "designSols": 500,
+    "fixedInstalledSystem": true
+  },
+  "supportedCrewCount": 4,
+  "averageEnergyRequiredPerTimestep": {
+    "value": 0.6,
+    "unit": "kW/hour"
+  },
+  "averageHeatOutput": {
+    "value": 0.6,
+    "unit": "kW"
+  },
+  "flowRules": [
+    {
+      "direction": "consume",
+      "thingId": "power",
+      "amount": 0.6,
+      "unit": "kW",
+      "cadence": "every-hour",
+      "id": "rule-1",
+      "thingLabel": "power"
+    },
+    {
+      "direction": "consume",
+      "thingId": "potable-water",
+      "amount": 0.5,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-2",
+      "thingLabel": "potable-water"
+    },
+    {
+      "direction": "produce",
+      "thingId": "grey-water",
+      "amount": 0.05,
+      "unit": "L",
+      "cadence": "every-day",
+      "id": "rule-3",
+      "thingLabel": "grey-water"
+    },
+    {
+      "direction": "produce",
+      "thingId": "dry-waste",
+      "amount": 0.1,
+      "unit": "kg",
+      "cadence": "every-day",
+      "id": "rule-4",
+      "thingLabel": "dry-waste"
+    }
+  ],
+  "foodProducts": [],
+  "supplementary": [
+    {
+      "id": "supp-1",
+      "name": "Flavour, salt and vitamin additives",
+      "direction": "input",
+      "amount": 0.03,
+      "unit": "kg/day"
+    }
+  ],
+  "crewScaling": {
+    "mode": "fixed"
+  }
+}
