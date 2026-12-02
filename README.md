@@ -7,7 +7,7 @@ Eleven example Custom Module configurations for the BioSim Module Configuration 
 ## How to use a demo module
  
 1. Download a `.json` file from this folder (or `demo-modules-configs.zip` for all eleven).
-2. Open the module builder: https://biosim.saladproject.org/
+2. Open the module builder: https://biosim.saladproject.org/challenge-submissions
 3. Choose **Upload Configuration** and select the file.
 4. Review the loaded flow rules, then click **Test Module** to run it against a starter mission.
 ## What is in each file
